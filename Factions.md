@@ -1,5 +1,3 @@
-# Factions
-
 ## Hermanns Huligans
 
 Sewer people, newly risen to the surface. Pale skin. Used to rough living and hunting animals in the sewers. Good interpersonal skills.
