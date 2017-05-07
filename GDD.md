@@ -75,6 +75,7 @@ Larger multi-branch tree. Each branch represents some victory codnition or tech 
     * For multiplayer the server calculates the results of the players/AI moves, clients just provide wanted actions
     * Communication through websockets or related technology
     * Client sends rpc calls
+    * Hex coordinates: http://www.redblobgames.com/grids/hexagons/#coordinates-axial
 
 * Client
     * UI (toolbars, menus, popups) with react/angular/other
